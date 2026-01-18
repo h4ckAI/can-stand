@@ -1,5 +1,5 @@
 import React, { useState, useCallback, useRef, useEffect } from 'react';
-import { Terminal, Folder, Mail, Grid3X3, Gamepad2, Settings, Trophy, FileText, Trash2, ChevronLeft, ChevronDown, X, Wifi, Signal, Battery, BatteryCharging, Search, Mic, User, Briefcase, Code, Gamepad, Sun, Moon, Bluetooth, Plane, Volume2, Globe, MessageCircle, Send, Loader2, Music, Activity, Calculator as CalculatorIcon, StickyNote, Calendar as CalendarIcon, PawPrint } from 'lucide-react';
+import { Terminal, Folder, Mail, Grid3X3, Gamepad2, Settings, Trophy, FileText, Trash2, ChevronLeft, ChevronDown, X, Wifi, Signal, Battery, BatteryCharging, Search, Mic, User, Briefcase, Code, Gamepad, Sun, Moon, Bluetooth, Plane, Volume2, Globe, MessageCircle, Send, Loader2, Music, Calculator as CalculatorIcon, StickyNote, Calendar as CalendarIcon, PawPrint, Worm } from 'lucide-react';
 import { useAchievements } from '@/contexts/AchievementContext';
 import { useSounds } from '@/hooks/useSounds';
 import goatSkullLogo from '@/assets/goat-skull-logo.png';
@@ -56,7 +56,7 @@ const apps: AppConfig[] = [
   { id: 'finder', title: 'Files', icon: <Folder className="w-6 h-6" />, color: 'from-amber-500 to-amber-700', component: Finder },
   { id: 'email', title: 'Email', icon: <Mail className="w-6 h-6" />, color: 'from-red-500 to-red-700', component: Email },
   { id: 'minesweeper', title: 'Minesweeper', icon: <Grid3X3 className="w-6 h-6" />, color: 'from-blue-500 to-blue-700', component: Minesweeper },
-  { id: 'snake', title: 'Snake', icon: <Activity className="w-6 h-6" />, color: 'from-green-500 to-green-700', component: Snake },
+  { id: 'snake', title: 'Snake', icon: <Worm className="w-6 h-6" />, color: 'from-green-500 to-green-700', component: Snake },
   { id: 'calculator', title: 'Calculator', icon: <CalculatorIcon className="w-6 h-6" />, color: 'from-cyan-500 to-cyan-700', component: Calculator },
   { id: 'notes', title: 'Notes', icon: <StickyNote className="w-6 h-6" />, color: 'from-yellow-500 to-yellow-700', component: NotesApp },
   { id: 'calendar', title: 'Calendar', icon: <CalendarIcon className="w-6 h-6" />, color: 'from-blue-500 to-blue-700', component: Calendar },
