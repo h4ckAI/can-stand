@@ -500,7 +500,7 @@ export function MobileSettings({ onBack, onWallpaperChange, currentWallpaper = '
               <div className="flex-1 text-left">
                 <p className="font-medium">Accent Color</p>
                 <p className="text-xs text-muted-foreground">
-                  {themes.find(t => t.id === selectedTheme)?.name || 'Cyber Blue'}
+                  {currentTheme.name}
                 </p>
               </div>
               <ChevronRight className="w-5 h-5 text-muted-foreground/50" />

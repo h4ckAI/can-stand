@@ -6,6 +6,7 @@ interface PetStats {
   happiness: number;
   energy: number;
   health: number;
+  isSleeping?: boolean;
 }
 
 interface Pet {

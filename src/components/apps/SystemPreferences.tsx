@@ -78,7 +78,7 @@ export function SystemPreferences({ onWallpaperChange, currentWallpaper = 'matri
   const [authSuccess, setAuthSuccess] = useState<string | null>(null);
   const { resetAchievements, unlockAchievement } = useAchievements();
   const { currentTheme, setTheme } = useTheme();
-  const { user, profile, isAuthenticated, loading } = useAuth();
+  const { user, profile, isAuthenticated, loading, signIn, signUp, signOut } = useAuth();
 
   // Don't block the UI on auth loading - most preferences work without auth
   const authLoading = loading;
@@ -456,7 +456,7 @@ export function SystemPreferences({ onWallpaperChange, currentWallpaper = 'matri
           ))}
         </div>
         <p className="text-xs text-muted-foreground mt-2">
-          Selected: {themes.find(t => t.id === selectedTheme)?.name}
+          Selected: {currentTheme.name}
         </p>
       </PreferencesSection>
 
