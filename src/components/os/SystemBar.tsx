@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Wifi, Volume2, Trophy, Search, Sparkles, X, Folder, FileText, Mail, Terminal, Gamepad2 } from 'lucide-react';
+import { Wifi, Volume2, Trophy, Search, Sparkles, X, Folder, FileText, Mail, Terminal, Worm, Gamepad2 } from 'lucide-react';
 import { useWindows } from '@/contexts/WindowContext';
 import { useAchievements } from '@/contexts/AchievementContext';
 import goatSkullLogo from '@/assets/goat-skull-logo.png';
@@ -71,7 +71,7 @@ export function SystemBar() {
     { id: 'finder', title: 'Finder', type: 'app', icon: <Folder className="w-4 h-4" />, action: () => openWindow('finder', 'Finder', 'finder') },
     { id: 'email', title: 'Email', type: 'app', icon: <Mail className="w-4 h-4" />, action: () => openWindow('email', 'Email', 'email') },
     { id: 'minesweeper', title: 'Minesweeper', type: 'app', icon: <Gamepad2 className="w-4 h-4" />, action: () => { openWindow('minesweeper', 'Minesweeper', 'minesweeper'); unlockAchievement('first_mine'); } },
-    { id: 'snake', title: 'Snake', type: 'app', icon: <Gamepad2 className="w-4 h-4" />, action: () => { openWindow('snake', 'Snake', 'snake'); unlockAchievement('gamer'); } },
+    { id: 'snake', title: 'Snake', type: 'app', icon: <Worm className="w-4 h-4" />, action: () => { openWindow('snake', 'Snake', 'snake'); unlockAchievement('gamer'); } },
     { id: 'aiassistant', title: 'AI Assistant', type: 'app', icon: <Sparkles className="w-4 h-4" />, action: () => { openWindow('aiassistant', 'AI Assistant', 'aiassistant'); unlockAchievement('ai_curious'); } },
     { id: 'about', title: 'About', type: 'folder', icon: <Folder className="w-4 h-4" />, action: () => openWindow('about-folder', 'About', 'finder', { folder: 'about' }) },
     { id: 'experience', title: 'Experience', type: 'folder', icon: <Folder className="w-4 h-4" />, action: () => openWindow('experience-folder', 'Experience', 'finder', { folder: 'experience' }) },
