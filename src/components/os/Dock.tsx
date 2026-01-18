@@ -1,5 +1,5 @@
 import React from 'react';
-import { Terminal, Folder, Mail, Grid3X3, Gamepad2, Settings, Music, Globe, Activity, Calculator as CalculatorIcon, StickyNote, Calendar as CalendarIcon } from 'lucide-react';
+import { Terminal, Folder, Mail, Grid3X3, Settings, Music, Globe, Worm, Calculator as CalculatorIcon, StickyNote, Calendar as CalendarIcon } from 'lucide-react';
 import { useWindows } from '@/contexts/WindowContext';
 import { useAchievements } from '@/contexts/AchievementContext';
 import { useSounds } from '@/hooks/useSounds';
@@ -52,7 +52,7 @@ const dockItems: DockItem[] = [
     id: 'snake', 
     title: 'Snake', 
     component: 'snake',
-    icon: <Activity className="w-6 h-6" />,
+    icon: <Worm className="w-6 h-6" />,
     color: 'from-green-500 to-green-700'
   },
   { 

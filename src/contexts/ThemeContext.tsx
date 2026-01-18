@@ -8,11 +8,11 @@ export interface ThemeOption {
 }
 
 export const themes: ThemeOption[] = [
-  { id: 'cyber', name: 'Cyber Blue', accent: 'hsl(187, 100%, 42%)', preview: 'from-cyan-500 to-cyan-700' },
-  { id: 'matrix', name: 'Matrix Green', accent: 'hsl(142, 100%, 50%)', preview: 'from-green-500 to-green-700' },
-  { id: 'neon', name: 'Neon Purple', accent: 'hsl(270, 100%, 65%)', preview: 'from-purple-500 to-purple-700' },
-  { id: 'amber', name: 'Amber', accent: 'hsl(45, 100%, 50%)', preview: 'from-amber-500 to-amber-700' },
-  { id: 'crimson', name: 'Crimson', accent: 'hsl(0, 72%, 51%)', preview: 'from-red-500 to-red-700' },
+  { id: 'cyber', name: 'Cyber Blue', accent: '187 100% 42%', preview: 'from-cyan-500 to-cyan-700' },
+  { id: 'matrix', name: 'Matrix Green', accent: '142 100% 50%', preview: 'from-green-500 to-green-700' },
+  { id: 'neon', name: 'Neon Purple', accent: '270 100% 65%', preview: 'from-purple-500 to-purple-700' },
+  { id: 'amber', name: 'Amber', accent: '45 100% 50%', preview: 'from-amber-500 to-amber-700' },
+  { id: 'crimson', name: 'Crimson', accent: '0 72% 51%', preview: 'from-red-500 to-red-700' },
 ];
 
 interface ThemeContextType {
@@ -55,12 +55,11 @@ export function ThemeProvider({ children }: ThemeProviderProps) {
   }, []);
 
   const applyTheme = (theme: ThemeOption) => {
+    // Set CSS variables with raw HSL values (no hsl() wrapper)
     document.documentElement.style.setProperty('--primary', theme.accent);
-    // Extract HSL values for ring color
-    const hslMatch = theme.accent.match(/hsl\((\d+),\s*(\d+)%,\s*(\d+)%\)/);
-    if (hslMatch) {
-      document.documentElement.style.setProperty('--ring', theme.accent);
-    }
+    document.documentElement.style.setProperty('--ring', theme.accent);
+    document.documentElement.style.setProperty('--sidebar-primary', theme.accent);
+    document.documentElement.style.setProperty('--sidebar-ring', theme.accent);
   };
 
   const setTheme = (theme: ThemeOption) => {
